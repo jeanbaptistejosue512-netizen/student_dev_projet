@@ -1,0 +1,25 @@
+Démarche suivie dans la réalisation du projet student_dev_projet
+
+Dans le cadre de ce projet, plusieurs étapes importantes ont été réalisées afin d’assurer une bonne organisation et une gestion efficace du code source. Les étapes suivies sont les suivantes :
+
+Création du projet
+Création du projet intitulé student_dev_projet.
+Mise en place de la structure du projet
+Organisation de l’ensemble des dossiers et fichiers nécessaires au bon fonctionnement du projet.
+Rédaction des contenus
+Élaboration et mise à jour des contenus des fichiers index.html et journal.txt.
+Initialisation du système de gestion de version
+Initialisation du dépôt Git du projet à l’aide de la commande :
+git init
+Ajout des fichiers au suivi de version
+Indexation de tous les fichiers du projet avec la commande :
+git add .
+Sauvegarde des modifications
+Création d’un commit afin d’enregistrer l’état du projet à l’aide de la commande :
+git commit -m "message"
+Connexion du projet local à un dépôt distant
+Liaison du dépôt local avec le dépôt GitHub à l’aide de la commande :
+git remote add origin URL
+Publication du projet en ligne
+Envoi du projet vers le dépôt distant avec la commande :
+git push -u origin nom_du_branch
